@@ -642,8 +642,8 @@ export default function Home() {
                 >
                   Explore Package →
                 </button> */}
-                  <Link
-                 to={`/weddings/${wedding.slug}`}
+                <Link
+                  to={`/weddings/${wedding.slug}`}
                   className="text-xs uppercase tracking-widest text-[#1C1C1C] cursor-pointer font-semibold border-b border-[#1C1C1C] pb-1 hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
                 >
                   Explore Package →

@@ -62,8 +62,7 @@ const WeddingDetails = () => {
 
   return (
     <main className="bg-[#FAF9F6] text-[#1C1C1C] pt-20">
-      {/* ================= HERO ================= */}
-      <section className="relative h-[65vh] min-h-[500px] overflow-hidden">
+      <section className="relative h-[65vh] md:min-h-[600px] overflow-hidden">
         <img
           src={w.heroImage}
           alt={w.title}
